@@ -118,9 +118,7 @@ summary:focus-visible {
 .lp-footer-links a:hover,
 .lp-footer-bottom a:hover { color: var(--lp-blue); }
 
-.lp-header-actions { display: flex; align-items: center; justify-self: end; gap: 18px; }
-.lp-login-link { color: #475569; font-size: 12px; font-weight: 700; text-decoration: none; }
-.lp-login-link:hover { color: var(--lp-blue); }
+.lp-header-actions { display: flex; align-items: center; justify-self: end; }
 
 .lp-button {
   display: inline-flex;
@@ -163,9 +161,6 @@ summary:focus-visible {
   background: #f8fafc;
   color: var(--lp-navy);
 }
-
-.lp-button-demo { border-color: #bfdbfe; background: var(--lp-light-blue); color: var(--lp-blue-dark); }
-.lp-button-demo:hover { border-color: #93c5fd; background: #dbeafe; color: var(--lp-blue-dark); }
 
 .lp-section { padding: 100px 0; }
 .lp-section-soft { background: var(--lp-background); }
@@ -559,7 +554,6 @@ summary:focus-visible {
   .lp-nav { width: 100%; justify-content: flex-start; grid-column: 1 / -1; grid-row: 2; overflow-x: auto; gap: 22px; padding: 4px 0 1px; scrollbar-width: thin; }
   .lp-nav a { flex: 0 0 auto; font-size: 11px; }
   .lp-header-actions { gap: 11px; }
-  .lp-login-link { font-size: 11px; }
   .lp-button-small { min-height: 37px; padding: 8px 11px; font-size: 11px; }
   .lp-hero { padding: 54px 0 68px; }
   .lp-hero-grid { grid-template-columns: 1fr; gap: 42px; }
@@ -595,7 +589,6 @@ summary:focus-visible {
   .lp-nav { gap: 17px; }
   .lp-nav a { font-size: 10px; }
   .lp-header-actions { gap: 8px; }
-  .lp-login-link { font-size: 10px; }
   .lp-button-small { min-height: 34px; padding: 7px 9px; font-size: 10px; }
   .lp-hero { padding: 45px 0 55px; }
   .lp-hero h1 { font-size: clamp(43px, 11vw, 55px); }

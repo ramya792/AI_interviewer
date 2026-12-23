@@ -7,7 +7,7 @@ explainable rubric-based feedback.
 ## Features
 
 - Candidate name, role, privacy consent and secure guest sessions
-- Email/password accounts, protected dashboard access and public demo entry
+- Direct dashboard access without an account or login
 - PDF validation and text extraction with contact redaction
 - Groq-powered resume analysis, question generation and evaluation
 - Eight-question text interview with answers, skips and early finish
@@ -27,13 +27,9 @@ Copy-Item .env.example .env
 uvicorn app.main:app --reload
 ```
 
-Open `http://127.0.0.1:8000` for the landing page. Create an account or log in to open the
-existing interview workflow at `/dashboard`, and visit `http://127.0.0.1:8000/docs` for the API.
-
-Create an account at `/signup` or log in at `/login` to access the dashboard. The public
-**Try Demo** option opens the same interview workflow without an account. Passwords are stored
-as scrypt hashes; account sessions use random, hashed tokens in HttpOnly cookies. Accounts are
-not email-verified, and password recovery is not configured.
+Open `http://127.0.0.1:8000` for the landing page. Select **Start interview** or open
+`http://127.0.0.1:8000/dashboard` to use the interview workflow directly, without creating an
+account or logging in. Visit `http://127.0.0.1:8000/docs` for the API.
 
 Configure real credentials in `.env`. Text interview question generation retains its
 existing fallback behavior. Video interviews require a Groq key and a Beyond Presence API

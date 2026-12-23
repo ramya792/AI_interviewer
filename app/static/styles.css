@@ -77,8 +77,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .topbar-progress-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
 .topbar-progress-count { margin-left: 3px; color: #94a3b8; font-size: 9px; font-weight: 750; letter-spacing: .06em; }
 .topbar-actions { display: flex; align-items: center; justify-self: end; gap: 9px; }
-.logout-form { margin: 0; }
-
 .text-button {
   min-height: 36px;
   padding: 7px 11px;

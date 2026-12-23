@@ -18,7 +18,6 @@ from app.models import (
     VideoInterviewAgent,
 )
 from app.schemas import AnswerSubmit, CandidateCreate, ModeUpdate, ProfileUpdate, RoleUpdate
-from app.services.auth_service import get_authenticated_account
 from app.services.pdf_service import PDFValidationError, extract_pdf
 from app.services.groq_service import GroqService
 from app.services.interview_service import InterviewService, final_score, question_score, result_band
@@ -85,11 +84,7 @@ def next_interview_turn(session: InterviewSession, next_number: int, db: Session
 def create_session(
     payload: CandidateCreate,
     db: Session = Depends(get_db),
-    ai_auth: str | None = Cookie(default=None),
-    ai_demo: str | None = Cookie(default=None),
 ):
-    if ai_demo != "1" and not get_authenticated_account(db, ai_auth):
-        raise HTTPException(401, "Log in or choose Try Demo before starting an interview.")
     name = payload.candidate_name.strip()
     if not payload.consent:
         raise HTTPException(400, "Privacy consent is required.")
